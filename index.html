@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+        <link rel="stylesheet" href="styles.css"/>
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    </head>
+
+ <body>
+    <div id="calculator">
+       <input type="text" id="display" readonly/>
+          <div id="dials">
+            <button onclick="appendDisplay('7')">7</button>
+            <button onclick="appendDisplay('8')">8</button>
+            <button onclick="appendDisplay('9')">9</button>
+            <button onclick="appendDisplay('4')">4</button>
+            <button onclick="appendDisplay('5')">5</button>
+            <button onclick="appendDisplay('6')">6</button>
+            <button onclick="appendDisplay('1')">1</button>
+            <button onclick="appendDisplay('2')">2</button>
+            <button onclick="appendDisplay('3')">3</button>
+            <button onclick="appendDisplay('0')">0</button>
+            <button onclick="appendDisplay('.')">.</button>
+            <button onclick="appendDisplay('*')">*</button>
+            <button onclick="appendDisplay('+')">+</button>
+            <button onclick="appendDisplay('%')">%</button>
+            <button onclick="appendDisplay('-')">-</button>
+            <button onclick="clearDisplay()">DEL</button>
+            <button onclick="calculate()">=</button>
+         </div>
+    </div>
+    <script src="script.js" defer></script>
+ </body>
+</html>

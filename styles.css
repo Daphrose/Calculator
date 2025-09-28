@@ -1,0 +1,37 @@
+#dials{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-gap: 10px;
+  margin-top: 60px;
+}
+button{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #eaeaea;
+  margin-left: 40px;
+  background-color: #FFE0B2;
+}
+button:hover{
+  background-color: #8C6E63;
+}
+#display{
+  display: flex;
+  align-items: center;
+  margin: auto;
+  width: 300px;
+  height: 50px;
+  border-radius: 10px;
+}
+#calculator{
+  border: 10px solid #eaeaea;
+  width: 400px;
+  height: 500px;
+  padding-top: 10px;
+  background-color: #eaeaea;
+ 
+}
+html{
+  display: flex;
+  justify-content: center;
+}
